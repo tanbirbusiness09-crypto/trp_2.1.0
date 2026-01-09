@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
 
   <style>
     /* ========= premium the by shuvoo ========= */
@@ -1932,7 +1933,6 @@
     .main-btn {
       width: 80px;
       height: 80px;
-      border: 2px solid #333;
       cursor: pointer;
       background: #fff;
       display: flex;
@@ -1948,7 +1948,7 @@
     }
 
     .main-btn img {
-      width: 100%;
+      width: 118%;
       height: 100%;
       object-fit: contain;
       padding: 5px;
@@ -1956,30 +1956,32 @@
 
     .input-line {
       border: none;
-      border-bottom: 2px solid #333;
-      width: 60px;
-      text-align: center;
+      border-bottom: 2px solid #f5eeee;
+      width: 106px;
+      text-align: justify;
       outline: none;
       font-weight: bold;
-      font-size: 12px;
+      font-size: 14px;
       background: transparent;
       padding: 5px 0;
     }
 
     .mid-input {
       position: absolute;
-      top: 1px;
-      left: -49px;
+      top: 13px;
+      left: -59px;
       width: 100%;
       text-align: center;
     }
 
     .mid-input input {
-      width: 80px;
+      width: 125px;
       padding: 3px;
-      border: 1px solid #ccc;
       border-radius: 3px;
-      font-size: 11px;
+      font-size: 13px;
+      font-style: var(--bg)black;
+      font-weight: bold;
+      border: none;
       text-align: center;
     }
 
@@ -2079,19 +2081,19 @@
     /* Enhanced Display Input Styles - Modal Style */
     .display-input-section {
       position: absolute;
-      bottom: 25%;
+      bottom: 15%;
       right: 27%;
-      display: flex;
-      gap: 70px;
+      /* display: flex; */
+      gap: 35px;
       justify-content: center;
       z-index: 10000;
-      background: rgba(255, 255, 255, 0.95);
+      /* background: rgba(255, 255, 255, 0.95); */
       -webkit-backdrop-filter: blur(0px);
       backdrop-filter: blur(0px);
-      border: 3px solid #d0d0d0;
-      border-radius: 12px;
+      /* border: 3px solid #d0d0d0; */
+      /* border-radius: 12px; */
       padding: 7px 20px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      /* box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); */
       margin-bottom: -31px;
     }
 
@@ -2103,8 +2105,8 @@
     }
 
     .display-input-group label {
-      font-weight: 400;
-      font-size: 12px;
+      font-weight: 600;
+      font-size: 13px;
       color: black;
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -2206,7 +2208,7 @@
     }
 
     .placed-image.patti-resized img {
-      width: 115px;
+      width: 112px;
       height: 100px;
       object-fit: contain;
     }
@@ -2243,7 +2245,7 @@
 
     .m-point {
       position: absolute;
-      z-index: 3;
+      z-index: 1000;
     }
 
     .m-point input {
@@ -2251,7 +2253,6 @@
       text-align: center;
       font-weight: bold;
       border: none;
-      border-bottom: 2px dotted #666;
       background: transparent;
       padding: 3px;
       font-size: 12px;
@@ -3178,13 +3179,13 @@
               </div>
               <div class="top-input-group"><label>Shoulder to Sleeve</label><input type="text" class="sync-top"
                   data-name="shoulder_to_sleeve"></div>
-              <div class="top-input-group"><label>Khayat Name</label><select class="sync-top" data-name="khayat_name">
-                  <option value="">Select Khayat</option>
-                  <option value="koddos">Khayat 1</option>
-                  <option value="Rsell">Khayat 2</option>
-                  <option value="Shihab">Khayat 3</option>
-                  <option value="Dolavai">Khayat 4</option>
-                  <option value="hamja">Khayat 5</option>
+              <div class="top-input-group"><label>Tailor</label><select class="sync-top" data-name="khayat_name">
+                  <option value="">Select</option>
+                  <option value="koddos">Rsell</option>
+                  <option value="Rsell">Koddus</option>
+                  <option value="Shihab">Shihab</option>
+                  <option value="Dolavai">Sayed</option>
+                  <option value="hamja">Khurshed</option>
                 </select></div>
             </div>
           </div>
@@ -3432,25 +3433,16 @@
             <!-- Sketch Container -->
             <div class="sketch-container">
               <div class="sketch-box front-view" id="front-bg" style="background-position: center 15px;">
-                <div class="m-point" style="top: 6%;left: 40%;">
+                <div class="m-point" style="top: 10%;left: 40%;">
                   <input type="text" data-name="shoulder" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
 
-                <div class="m-point" style="top: 11%;left: 49%;">
-                  <input type="text" data-name="collar_size" class="sync-bottom"
-                    style="font-weight: bold; font-size: 14px; background: white;">
-                </div>
 
-                <div class="m-point" style="top: 38%;left: 78%;">
-                  <input type="text" data-name="rest" class="sync-bottom"
-                    style="font-weight: bold; font-size: 14px; background: white;">
-                </div>
 
-                <div class="m-point" style="top: 18%;left: 28%;">
-                  <input type="text" data-name="shoulder_to_sleeve" class="sync-bottom"
-                    style="font-weight: bold; font-size: 14px; background: white;">
-                </div>
+
+
+
 
                 <div class="measurement-line-wrapper" style="top:15%; right:5%;">
                   <span style="font-size:10px; background:white; padding:2px;">LENGTH</span>
@@ -3473,7 +3465,7 @@
                   <img src="https://i.ibb.co/6c97491x/placeholder.png" id="placedImg2">
                   <div class="placed-label" id="placed2-label"></div>
                 </div>
-                <div class="placed-image" id="placed-patti" style="top: 8%; left: 29%;display: none;">
+                <div class="placed-image" id="placed-patti" style="top: 9%; left: 30%;display: none;">
                   <img src="https://i.ibb.co/6c97491x/placeholder.png" id="placedImg3">
                   <div class="placed-label" id="placed3-label"></div>
                 </div>
@@ -3502,8 +3494,22 @@
                   </div>
                 </div>
 
+                <!-- Moved Inputs -->
+                <div class="m-point" style="top: 0%;left: 37%;">
+                  <input type="text" data-name="collar_size" class="sync-bottom"
+                    style="font-weight: bold; font-size: 14px; background: white;">
+                </div>
+                <div class="m-point" style="top: 12%;left: 45%;">
+                  <input type="text" data-name="shoulder_to_sleeve" class="sync-bottom"
+                    style="font-weight: bold; font-size: 14px; background: white;">
+                </div>
+                <div class="m-point" style="top: 38%;left: 59%;">
+                  <input type="text" data-name="rest" class="sync-bottom"
+                    style="font-weight: bold; font-size: 14px; background: white;">
+                </div>
+
                 <!-- Measurement Points -->
-                <div class="m-point" style="top:12%; left:9%;">
+                <div class="m-point" style="top:11%; left:14%;">
                   <input type="text" data-name="down" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
@@ -3515,11 +3521,11 @@
                   <input type="text" data-name="chest_down" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
-                <div class="m-point" style="top:24%; left:0%;">
+                <div class="m-point" style="top:24%; left:7%;">
                   <input type="text" data-name="middle" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
-                <div class="m-point" style="top:14%; left:60%;">
+                <div class="m-point" style="top:18%; left:57%;">
                   <input type="text" data-name="mohra" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
@@ -3527,15 +3533,15 @@
                   <input type="text" data-name="wasa" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
-                <div class="m-point" style="top:41%; left:36%;">
+                <div class="m-point" style="top:43%; left:36%;">
                   <input type="text" data-name="hip" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
-                <div class="m-point" style="top:74%; left:8%;">
+                <div class="m-point" style="top:78%; left:12%;">
                   <input type="text" data-name="bottom_width" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
-                <div class="m-point" style="top:80%; left:34%;">
+                <div class="m-point" style="top:85%; left:41%;">
                   <input type="text" data-name="buttom_length" class="sync-bottom"
                     style="font-weight: bold; font-size: 14px; background: white;">
                 </div>
@@ -3562,64 +3568,6 @@
             <textarea placeholder="নোট লিখুন..." id="tailoring-note"></textarea>
           </div>
 
-          <!-- Customer Copy -->
-          <div class="customer-info-section">
-            <h3>Customer Copy</h3>
-            <div class="customer-info-grid-tailoring">
-              <div class="customer-input-group">
-                <label>Serial No</label>
-                <input type="text" id="serial-no-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Booking Date</label>
-                <input type="text" id="booking-date-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Delivery Date</label>
-                <input type="text" id="delivery-date-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Name</label>
-                <input type="text" id="customer-name-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Mobile No</label>
-                <input type="text" id="mobile-no-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Design</label>
-                <input type="text" id="customer-design-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Total Pieces</label>
-                <input type="text" id="total-pieces-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Type</label>
-                <input type="text" id="customer-type-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Fabric</label>
-                <input type="text" id="fabric-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Total Amount</label>
-                <input type="text" id="total-amount-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Price per Piece</label>
-                <input type="text" id="price-per-piece-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Advance</label>
-                <input type="text" id="advance-copy" readonly>
-              </div>
-              <div class="customer-input-group">
-                <label>Due Amount</label>
-                <input type="text" id="due-amount-copy" readonly>
-              </div>
-            </div>
-          </div>
 
           <!-- Action Buttons -->
           <div class="print-btn no-print">
@@ -4798,9 +4746,8 @@
       container.innerHTML = ''; // Clear previous
 
       // Use QRCode.js library
-      // We encode the Serial Number. Later this can be a URL like: https://myshop.com/track?id=SERIAL
       try {
-        new QRCode(container, {
+        const qr = new QRCode(container, {
           text: serial,
           width: 90,
           height: 90,
@@ -4808,6 +4755,20 @@
           colorLight: "#ffffff",
           correctLevel: QRCode.CorrectLevel.H
         });
+
+        // Wait specifically for the canvas/img to be generated to ensure it is printable
+        setTimeout(() => {
+          const canvas = container.querySelector('canvas');
+          if (canvas) {
+            const img = document.createElement('img');
+            img.src = canvas.toDataURL('image/png');
+            img.style.width = '90px';
+            img.style.height = '90px';
+            container.innerHTML = '';
+            container.appendChild(img);
+          }
+        }, 100);
+
       } catch (e) {
         console.error("QR Generation failed", e);
         container.innerHTML = `<span style="font-size:10px;">${serial}</span>`;
@@ -4834,6 +4795,37 @@
       const x = new Date(dateStr || new Date());
       x.setDate(x.getDate() + n);
       return x.toISOString().slice(0, 10);
+    };
+
+    // Unified Print Helper (Robust In-Page Method)
+    window.printHTML = function (html, extraStyles = '') {
+      const area = document.getElementById('printArea');
+      if (!area) {
+        const div = document.createElement('div');
+        div.id = 'printArea';
+        document.body.appendChild(div);
+      }
+
+      const printArea = document.getElementById('printArea');
+
+      // Process the HTML to ensure inputs are captured as text
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = html;
+
+      // Re-apply extra styles for this print session
+      const styleTag = document.createElement('style');
+      styleTag.innerHTML = `@media print { ${extraStyles} }`;
+      tempDiv.appendChild(styleTag);
+
+      printArea.innerHTML = tempDiv.innerHTML;
+      printArea.style.display = 'block';
+
+      // Wait for rendering then print
+      setTimeout(() => {
+        window.print();
+        printArea.style.display = 'none';
+        printArea.innerHTML = '';
+      }, 500);
     };
 
     // ===== Toast Notification =====
@@ -4991,73 +4983,59 @@
     }
 
     // ===== Professional Tailoring Form Functions =====
+    // Updated Design Options (Matching HTML)
     const tailoringDesigns = {
-      'saudi': {
-        front: 'https://i.ibb.co/QjDv6z8m/Emaraty-bck.png',
-        back: 'https://i.ibb.co/zTvc8VSD/download.png',
-        text: 'SAUDI (সৌদি)'
-      },
-      'kuwaiti': {
-        front: 'https://i.ibb.co/cX1VzKBY/kuwaiti-front.png',
-        back: 'https://i.ibb.co/ynVJYQC7/kuwaiti-back.png',
-        text: 'KUWAITI (কুয়েতি)'
-      },
-      'qatari': {
-        front: 'https://i.ibb.co/Jj077vLz/qatari-front.png',
-        back: 'https://i.ibb.co/wrBBQxbt/qatari-back.png',
-        text: 'QATARI (কাতারি)'
-      },
-      'emirati': {
-        front: 'https://i.ibb.co/4ZHqJMFT/emirati-front.png',
-        back: 'https://i.ibb.co/wNJZcJ3m/emirati-back.png',
-        text: 'EMIRATI (ইমারতি)'
-      },
-      'sudani': {
-        front: 'https://i.ibb.co/d0HK90bd/sudani-front.png',
-        back: 'https://i.ibb.co/fdNw9cfd/sudani-back.png',
-        text: 'SUDANI (সুদানি)'
-      },
-      'placeholder': {
-        front: 'https://i.ibb.co/p6CkyhhY/placeholder.png',
-        back: 'https://i.ibb.co/p6CkyhhY/placeholder.png',
-        text: 'PLACEHOLDER'
-      }
+      'design1': { front: 'https://i.ibb.co/YF9hvxhv/download-1.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'DESIGN 1' },
+      'design2': { front: 'https://i.ibb.co/RTjSZ6cj/download-2.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'DESIGN 2' },
+      'design3': { front: 'https://i.ibb.co/CpmWJcQm/download-3.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'DESIGN 3' },
+      'design4': { front: 'https://i.ibb.co/CpmWJcQm/download-3.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'DESIGN 4' },
+      'design5': { front: 'https://i.ibb.co/RTjSZ6cj/download-2.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'DESIGN 5' },
+      'emaraty': { front: 'https://i.ibb.co/Z7VXY5c/Emaraty-bck.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'EMIRATI BACK' },
+      'emaraty-front': { front: 'https://i.ibb.co/vvRmhktm/Emaraty-front.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'EMIRATI FRONT' },
+      'kowaity-back': { front: 'https://i.ibb.co/5Wj45dbK/kowaity-Back.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'KUWAITI BACK' },
+      'kowaity-front': { front: 'https://i.ibb.co/CrtvT8Qk/kowaity-fornt.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'KUWAITI FRONT' },
+      'noom-back': { front: 'https://i.ibb.co/7tNr7bYS/noom-back.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'NOOM BACK' },
+      'noom-front': { front: 'https://i.ibb.co/1tLbT2hV/Noom-front.png', back: 'https://i.ibb.co/zTvc8VSD/download.png', text: 'NOOM FRONT' },
+      'placeholder': { front: 'https://i.ibb.co/p6CkyhhY/placeholder.png', back: 'https://i.ibb.co/p6CkyhhY/placeholder.png', text: 'DEFAULT' }
     };
 
-    function tailoringToggleD(id) {
-      const el = document.getElementById(id);
-      const isGrid = el.style.display === 'grid';
-
-      // Close all
-      document.querySelectorAll('.dropdown-box').forEach(d => d.style.display = 'none');
-
-      // Toggle current
-      if (!isGrid) el.style.display = 'grid';
-    }
-
-    function tailoringSetDesign(type, iconSrc) {
+    // Rename to match HTML onclick
+    window.setBackgroundDesign = function (type, iconSrc) {
       const cfg = tailoringDesigns[type];
       if (!cfg) return;
 
-      // 1. Update Sidebar Icon
       const mainImg = document.getElementById('img0');
-      if (mainImg) mainImg.src = iconSrc;
+      if (mainImg) mainImg.src = iconSrc || cfg.front;
 
-      // 2. Update Input Line Text
-      const container = document.getElementById('d0').parentElement;
-      const textInput = container.querySelector('.input-line');
+      const textInput = document.querySelector('.dropdown-box#backgroundSelector').parentElement.querySelector('.input-line');
       if (textInput) textInput.value = cfg.text;
 
-      // 3. Update Background Images (Front & Back)
       const frontBox = document.getElementById('front-bg');
       const backBox = document.getElementById('back-bg');
-
       if (frontBox) frontBox.style.backgroundImage = `url('${cfg.front}')`;
       if (backBox) backBox.style.backgroundImage = `url('${cfg.back}')`;
 
-      // Close Dropdown
-      document.getElementById('d0').style.display = 'none';
-    }
+      document.getElementById('backgroundSelector').style.display = 'none';
+    };
+
+    // Sidebar Dropdown Toggles
+    window.tailoringToggleD = function (id) {
+      const el = document.getElementById(id);
+      const all = document.querySelectorAll('.dropdown-box');
+      const currentDisplay = el.style.display;
+
+      // Close others
+      all.forEach(d => { if (d.id !== 'backgroundSelector') d.style.display = 'none'; });
+
+      // Toggle current
+      el.style.display = currentDisplay === 'none' ? 'grid' : 'none';
+    };
+
+    window.toggleBackgroundSelector = function () {
+      const el = document.getElementById('backgroundSelector');
+      const current = el.style.display;
+      el.style.display = current === 'none' ? 'grid' : 'none';
+    };
 
     function tailoringSetI(mainId, src, dropId, name, labelText) {
       // Update sidebar image
@@ -5205,383 +5183,399 @@
       });
     }
 
-    function tailoringSetupCustomerInfo() {
-      // Auto generate Serial No
-      let serialCounter = localStorage.getItem('tailoringSerialCounter') || 0;
-      serialCounter = parseInt(serialCounter) + 1;
-      localStorage.setItem('tailoringSerialCounter', serialCounter);
-      const serialNo = `ALI-A${String(serialCounter).padStart(3, '0')}`;
-      document.getElementById('serial-no').value = serialNo;
-      document.getElementById('serial-no-copy').value = serialNo;
+    // ========== CENTRALIZED MEASUREMENT SYSTEM (ANTIGRAVITY v5) ==========
+    window.MEASUREMENT_STATE = { isEditing: false, editingId: null };
 
-      // Format date for display
-      function formatDate(dateStr) {
-        if (!dateStr) return '';
-        const date = new Date(dateStr);
-        return date.toLocaleDateString('en-GB');
+    // 1. Core QR & Barcode Helpers
+    window.generateOrderQR = function (text, elementId = 'orderQrCodeContainer') {
+      const container = document.getElementById(elementId);
+      if (!container) return;
+      container.innerHTML = '';
+      try {
+        new QRCode(container, {
+          text: text, width: 90, height: 90,
+          colorDark: "#000000", colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      } catch (e) { console.error("QR Error", e); }
+    };
+
+    // 2. Serial Number Management
+    function getNextSerial() {
+      let nextNum = parseInt(localStorage.getItem('tailoring_next_num'));
+      if (isNaN(nextNum)) {
+        const current = store.get('measurements', []);
+        let max = 1100;
+        current.forEach(m => {
+          const n = parseInt((m.serial || "").substring(1));
+          if (!isNaN(n) && n > max) max = n;
+        });
+        nextNum = max + 1;
+        localStorage.setItem('tailoring_next_num', nextNum);
       }
+      return 'A' + nextNum;
+    }
 
-      // Auto set Booking Date (today)
-      const today = new Date();
-      const bookingDate = today.toISOString().split('T')[0];
-      document.getElementById('booking-date').value = bookingDate;
-      document.getElementById('booking-date-copy').value = formatDate(bookingDate);
+    function commitSerial() {
+      let nextNum = parseInt(localStorage.getItem('tailoring_next_num')) || 1101;
+      localStorage.setItem('tailoring_next_num', nextNum + 1);
+    }
 
-      // Auto set Delivery Date (1 week from today)
-      const deliveryDate = new Date(today);
-      deliveryDate.setDate(deliveryDate.getDate() + 7);
-      const deliveryDateStr = deliveryDate.toISOString().split('T')[0];
-      document.getElementById('delivery-date').value = deliveryDateStr;
-      document.getElementById('delivery-date-copy').value = formatDate(deliveryDateStr);
-
-      // Update date copy when dates change
-      document.getElementById('booking-date').addEventListener('change', function () {
-        document.getElementById('booking-date-copy').value = formatDate(this.value);
+    // 3. Form Lifecycle
+    function initializeTailoringForm() {
+      tailoringSetupSyncing();
+      ['total-amount', 'advance', 'total-pieces'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.oninput = calculateLogic;
       });
-      document.getElementById('delivery-date').addEventListener('change', function () {
-        document.getElementById('delivery-date-copy').value = formatDate(this.value);
+      if (!window.MEASUREMENT_STATE.isEditing) resetMeasurementForm();
+      if (typeof applyLabelsToForm === 'function') applyLabelsToForm();
+      if (typeof loadCatalogImagesToForm === 'function') loadCatalogImagesToForm();
+    }
+
+    function calculateLogic() {
+      const total = parseFloat(document.getElementById('total-amount').value) || 0;
+      const advance = parseFloat(document.getElementById('advance').value) || 0;
+      const pieces = parseInt(document.getElementById('total-pieces').value) || 1;
+      const due = total - advance;
+      document.getElementById('due-amount').value = (due >= 0 ? due : 0).toFixed(2);
+      document.getElementById('price-per-piece').value = (total / pieces).toFixed(2);
+    }
+
+    function resetMeasurementForm() {
+      window.MEASUREMENT_STATE.isEditing = false;
+      window.MEASUREMENT_STATE.editingId = null;
+      const container = document.querySelector('#newMeasurement');
+      if (!container) return;
+      container.querySelectorAll('input, select, textarea').forEach(i => i.value = '');
+
+      // Reset sidebar images to placeholder
+      ['img1', 'img2', 'img3', 'img4'].forEach(id => {
+        const img = document.getElementById(id);
+        if (img) img.src = 'https://i.ibb.co/6c97491x/placeholder.png';
+      });
+      // Reset placed images visibility
+      ['placed-collar', 'placed-sleeve', 'placed-patti', 'placed-pocket'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = 'none';
       });
 
-      // Sync customer info to copy
-      function syncToCopy() {
-        document.getElementById('customer-name-copy').value = document.getElementById('customer-name').value;
-        document.getElementById('mobile-no-copy').value = document.getElementById('mobile-no').value;
-        const designSelect = document.getElementById('customer-design');
-        const designText = designSelect.options[designSelect.selectedIndex].text;
-        document.getElementById('customer-design-copy').value = designText;
-        const typeSelect = document.getElementById('customer-type');
-        const typeText = typeSelect.options[typeSelect.selectedIndex].text;
-        document.getElementById('customer-type-copy').value = typeText;
-        document.getElementById('fabric-copy').value = document.getElementById('fabric').value;
-        document.getElementById('total-amount-copy').value = document.getElementById('total-amount').value;
-        document.getElementById('price-per-piece-copy').value = document.getElementById('price-per-piece').value;
-        document.getElementById('advance-copy').value = document.getElementById('advance').value;
-        document.getElementById('due-amount-copy').value = document.getElementById('due-amount').value;
-        document.getElementById('total-pieces-copy').value = document.getElementById('total-pieces').value;
-      }
+      document.getElementById('total-pieces').value = 1;
+      const now = new Date();
+      document.getElementById('booking-date').value = now.toISOString().split('T')[0];
+      const deliv = new Date(); deliv.setDate(now.getDate() + 7);
+      document.getElementById('delivery-date').value = deliv.toISOString().split('T')[0];
+      const sn = getNextSerial();
+      document.getElementById('serial-no').value = sn;
+      generateOrderQR(sn);
+      const btn = document.querySelector('#newMeasurement .btn.success');
+      if (btn) btn.innerHTML = '<i class="fas fa-save"></i> SAVE MEASUREMENT';
+    }
 
-      // Calculate Price per Piece
-      function calculatePricePerPiece() {
-        const totalAmount = parseFloat(document.getElementById('total-amount').value) || 0;
-        const totalPieces = parseInt(document.getElementById('total-pieces').value) || 1;
-        if (totalPieces > 1 && totalAmount > 0) {
-          const pricePerPiece = totalAmount / totalPieces;
-          document.getElementById('price-per-piece').value = pricePerPiece.toFixed(2);
-          document.getElementById('price-per-piece-copy').value = pricePerPiece.toFixed(2);
-        } else {
-          document.getElementById('price-per-piece').value = totalAmount;
-          document.getElementById('price-per-piece-copy').value = totalAmount;
+    // 4. Edit Workflow
+    window.editMeasurement = function (id) {
+      const m = store.get('measurements', []).find(x => x.id === id);
+      if (!m) return showToast('Not found', 'error');
+
+      window.MEASUREMENT_STATE.isEditing = true;
+      window.MEASUREMENT_STATE.editingId = id;
+      setPage('newMeasurement');
+
+      setTimeout(() => {
+        document.getElementById('serial-no').value = m.serial || '';
+        document.getElementById('customer-name').value = m.name || '';
+        document.getElementById('mobile-no').value = m.mobile || '';
+        document.getElementById('booking-date').value = m.booking || '';
+        document.getElementById('delivery-date').value = m.delivery || '';
+        document.getElementById('customer-design').value = m.design || '';
+        document.getElementById('total-pieces').value = m.totalPieces || 1;
+        document.getElementById('customer-type').value = m.type || '';
+        document.getElementById('fabric').value = m.fabric || '';
+        document.getElementById('total-amount').value = m.total || 0;
+        document.getElementById('advance').value = m.advance || 0;
+        document.getElementById('due-amount').value = m.due || 0;
+        document.getElementById('price-per-piece').value = m.pricePerPiece || 0;
+        if (document.getElementById('tailoring-note')) document.getElementById('tailoring-note').value = m.note || '';
+
+        // Restore Backgrounds
+        if (m.frontBg && document.getElementById('front-bg')) document.getElementById('front-bg').style.backgroundImage = m.frontBg;
+        if (m.backBg && document.getElementById('back-bg')) document.getElementById('back-bg').style.backgroundImage = m.backBg;
+
+        // Restore Sidebar Images
+        if (m.sidebarImages) {
+          Object.entries(m.sidebarImages).forEach(([id, src]) => {
+            const img = document.getElementById(id);
+            if (img) img.src = src;
+          });
         }
-      }
 
-      // Calculate Due Amount
-      function calculateDueAmount() {
-        const totalAmount = parseFloat(document.getElementById('total-amount').value) || 0;
-        const advance = parseFloat(document.getElementById('advance').value) || 0;
-        const dueAmount = totalAmount - advance;
-        document.getElementById('due-amount').value = dueAmount.toFixed(2);
-        document.getElementById('due-amount-copy').value = dueAmount.toFixed(2);
-      }
+        // Restore MID Inputs
+        if (m.midValues) {
+          Object.entries(m.midValues).forEach(([imgId, val]) => {
+            const inp = document.querySelector(`.mid-input input[data-img="${imgId}"]`);
+            if (inp) inp.value = val;
+          });
+        }
 
-      // Event listeners
-      document.getElementById('customer-name').addEventListener('input', syncToCopy);
-      document.getElementById('mobile-no').addEventListener('input', syncToCopy);
-      document.getElementById('customer-design').addEventListener('change', syncToCopy);
-      document.getElementById('customer-type').addEventListener('change', syncToCopy);
-      document.getElementById('fabric').addEventListener('input', syncToCopy);
-      document.getElementById('total-pieces').addEventListener('input', function () {
-        syncToCopy();
-        calculatePricePerPiece();
+        // Restore Placed Images display and labels
+        if (m.placedImages) {
+          Object.entries(m.placedImages).forEach(([id, cfg]) => {
+            const el = document.getElementById(id);
+            if (el) {
+              el.style.display = cfg.visible ? 'block' : 'none';
+              const img = el.querySelector('img');
+              if (img) img.src = cfg.src;
+              const lbl = el.querySelector('.placed-label');
+              if (lbl) lbl.textContent = cfg.label;
+            }
+          });
+        }
+
+        // Dynamics (Sync points and others)
+        if (m.measurements) {
+          document.querySelectorAll('[data-name]').forEach(i => {
+            const key = i.dataset.name;
+            if (key && m.measurements[key] !== undefined) i.value = m.measurements[key];
+          });
+        }
+
+        const btn = document.querySelector('#newMeasurement .btn.success');
+        if (btn) btn.innerHTML = '<i class="fas fa-edit"></i> UPDATE MEASUREMENT';
+        generateOrderQR(m.serial);
+        showToast('Editing ' + m.serial);
+      }, 150);
+    };
+
+    // 5. Save Workflow
+    window.tailoringSaveToERP = function (shouldReset = true) {
+      const name = document.getElementById('customer-name').value;
+      const mobile = document.getElementById('mobile-no').value;
+      if (!name || !mobile) return showToast('Name and Mobile required', 'error');
+
+      const measurements = {};
+      document.querySelectorAll('#newMeasurement [data-name]').forEach(i => {
+        if (i.dataset.name) measurements[i.dataset.name] = i.value;
       });
-      document.getElementById('total-amount').addEventListener('input', function () {
-        syncToCopy();
-        calculatePricePerPiece();
-        calculateDueAmount();
-      });
-      document.getElementById('advance').addEventListener('input', function () {
-        syncToCopy();
-        calculateDueAmount();
-      });
-    }
 
-    function tailoringPrintForm() {
-      const formContent = document.querySelector('.professional-tailoring-form').innerHTML;
-      printHTML(formContent);
-    }
+      // Collect Sidebar and Visual Data
+      const sidebarImages = {};
+      ['img1', 'img2', 'img3', 'img4'].forEach(id => {
+        const img = document.getElementById(id);
+        if (img) sidebarImages[id] = img.src;
+      });
 
-    function tailoringSaveForm() {
-      const formData = {
-        id: uuid(),
-        serialNo: document.getElementById('serial-no').value,
-        bookingDate: document.getElementById('booking-date').value,
-        deliveryDate: document.getElementById('delivery-date').value,
-        customerName: document.getElementById('customer-name').value,
-        mobileNo: document.getElementById('mobile-no').value,
+      const midValues = {};
+      document.querySelectorAll('.mid-input input[data-img]').forEach(inp => {
+        midValues[inp.dataset.img] = inp.value;
+      });
+
+      const placedImages = {};
+      ['placed-collar', 'placed-sleeve', 'placed-patti', 'placed-pocket'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          placedImages[id] = {
+            visible: el.style.display !== 'none',
+            src: el.querySelector('img')?.src || '',
+            label: el.querySelector('.placed-label')?.textContent || ''
+          };
+        }
+      });
+
+      const data = {
+        serial: document.getElementById('serial-no').value,
+        name, mobile,
+        booking: document.getElementById('booking-date').value,
+        delivery: document.getElementById('delivery-date').value,
         design: document.getElementById('customer-design').value,
         totalPieces: document.getElementById('total-pieces').value,
         type: document.getElementById('customer-type').value,
         fabric: document.getElementById('fabric').value,
-        totalAmount: document.getElementById('total-amount').value,
-        pricePerPiece: document.getElementById('price-per-piece').value,
+        total: document.getElementById('total-amount').value,
         advance: document.getElementById('advance').value,
-        dueAmount: document.getElementById('due-amount').value,
-        measurements: {},
-        note: document.getElementById('tailoring-note').value,
-        createdAt: new Date().toISOString(),
-        status: 'Pending'
+        due: document.getElementById('due-amount').value,
+        pricePerPiece: document.getElementById('price-per-piece').value,
+        note: document.getElementById('tailoring-note')?.value || '',
+        measurements,
+        sidebarImages,
+        midValues,
+        placedImages,
+        frontBg: document.getElementById('front-bg')?.style.backgroundImage || '',
+        backBg: document.getElementById('back-bg')?.style.backgroundImage || '',
+        updatedAt: new Date().toISOString()
       };
 
-      // Collect measurement inputs
-      document.querySelectorAll('.sync-top').forEach(input => {
-        if (input.dataset.name) {
-          formData.measurements[input.dataset.name] = input.value;
-        }
-      });
-
-      // Save to localStorage
-      const savedForms = JSON.parse(localStorage.getItem('tailoringForms') || '[]');
-      savedForms.push(formData);
-      localStorage.setItem('tailoringForms', JSON.stringify(savedForms));
-
-      showToast('Tailoring form saved successfully!');
-    }
-
-    function tailoringSaveToERP() {
-      const formData = {
-        id: uuid(),
-        serial: document.getElementById('serial-no').value,
-        booking: document.getElementById('booking-date').value,
-        delivery: document.getElementById('delivery-date').value,
-        name: document.getElementById('customer-name').value,
-        mobile: document.getElementById('mobile-no').value,
-        design: document.getElementById('customer-design').value,
-        totalPieces: parseInt(document.getElementById('total-pieces').value) || 1,
-        type: document.getElementById('customer-type').value,
-        fabric: document.getElementById('fabric').value,
-        total: parseFloat(document.getElementById('total-amount').value) || 0,
-        advance: parseFloat(document.getElementById('advance').value) || 0,
-        due: parseFloat(document.getElementById('due-amount').value) || 0,
-        status: 'Pending',
-        createdAt: new Date().toISOString()
-      };
-
-      // Save to ERP measurements
-      const measurements = store.get('measurements', []);
-      measurements.push(formData);
-      store.set('measurements', measurements);
-
-      // Also save to tailoring forms
-      tailoringSaveForm();
-
-      showToast('Measurement saved to ERP system!');
-      setPage('home');
-      renderStats();
-      renderHomeRecent();
-    }
-
-    function initializeTailoringForm() {
-      tailoringSetupSyncing();
-      tailoringSetupCustomerInfo();
-
-      // Generate serial number starting from AL1010
-      let serialCounter = localStorage.getItem('tailoringSerialCounter');
-      if (!serialCounter) {
-        serialCounter = 1009; // 1009 + 1 = 1010
-      }
-      serialCounter = parseInt(serialCounter) + 1;
-      const serialNo = `AL${serialCounter}`;
-      document.getElementById('serial-no').value = serialNo;
-      localStorage.setItem('tailoringSerialCounter', serialCounter);
-
-      // Generate Initial QR Code
-      generateOrderQR(serialNo); // Function added below
-
-      // Close dropdowns when clicking outside
-      document.addEventListener('click', function (e) {
-        if (!e.target.closest('.select-group')) {
-          document.querySelectorAll('.dropdown-box').forEach(dropdown => {
-            dropdown.style.display = 'none';
-          });
-        }
-      });
-
-      // Apply Custom Labels from Settings
-      applyLabelsToForm();
-      // Load Custom Catalog Images from Settings
-      loadCatalogImagesToForm();
-
-      // Enter key navigation for input boxes
-      const topInputs = Array.from(document.querySelectorAll('.top-input-section input[type="text"]'));
-      topInputs.forEach((input, index) => {
-        input.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter') {
-            e.preventDefault();
-            const nextIndex = (index + 1) % topInputs.length;
-            topInputs[nextIndex].focus();
-            topInputs[nextIndex].select();
-          }
-        });
-      });
-
-      // Also for mid-input boxes
-      const midInputs = Array.from(document.querySelectorAll('.mid-input input[type="text"]'));
-      midInputs.forEach((input, index) => {
-        input.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter') {
-            e.preventDefault();
-            const nextIndex = (index + 1) % midInputs.length;
-            midInputs[nextIndex].focus();
-            midInputs[nextIndex].select();
-          }
-        });
-      });
-    }
-
-    // ===== Enhanced Delivery Functionality =====
-    window.prefillDelivery = function (id) {
       const ms = store.get('measurements', []);
-      const m = ms.find(x => x.id === id);
-      if (!m) return;
+      let savedId = null;
+      if (window.MEASUREMENT_STATE.isEditing && window.MEASUREMENT_STATE.editingId) {
+        savedId = window.MEASUREMENT_STATE.editingId;
+        const idx = ms.findIndex(x => x.id === savedId);
+        if (idx > -1) {
+          ms[idx] = { ...ms[idx], ...data };
+          ms[idx].editCount = (ms[idx].editCount || 0) + 1;
+          store.set('measurements', ms);
+          showToast('Updated Record: ' + data.serial);
+        } else {
+          // Fallback: if editingId not found in array somehow
+          data.id = savedId;
+          ms.push(data);
+          store.set('measurements', ms);
+        }
+      } else {
+        savedId = uuid();
+        data.id = savedId;
+        data.createdAt = new Date().toISOString();
+        data.status = 'Pending';
+        ms.push(data);
+        store.set('measurements', ms);
+        commitSerial();
+        showToast('Saved New Record: ' + data.serial);
+      }
 
-      window.currentDeliveryMeasurementId = id;
-      setPage('home');
-      $('#td_name').value = m.name;
-      $('#td_serial').value = m.serial;
-      $('#td_mobile').value = m.mobile || '';
-      $('#td_pieces').value = m.totalPieces || 1;
-      $('#td_amount').value = m.total || 0;
-      $('#td_method').value = 'Cash';
-      $('#td_date').value = todayStr();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      showToast('Customer information loaded for delivery');
+      if (shouldReset) resetMeasurementForm();
+      renderAllMeasurements();
+      renderStats();
+      return savedId;
     };
 
-    // ===== Enhanced Table Rendering Functions =====
-    function measurementTable(rows) {
-      return `<div class="table-wrap"><table><thead><tr>
-        <th>Serial</th><th>Name</th><th>Mobile</th><th>Booking</th><th>Delivery</th>
-        <th>Total</th><th>Advance</th><th>Due</th><th>Status</th><th>Prints</th><th>Edits</th><th>Actions</th>
-      </tr></thead><tbody>
-      ${rows.map(r => `<tr>
-        <td>${r.serial}</td><td>${r.name}</td><td>${r.mobile || ''}</td>
-        <td>${r.booking}</td><td>${r.delivery}</td>
-        <td><span class="sr">﷼</span> ${num(r.total)}</td>
-        <td><span class="sr">﷼</span> ${num(r.advance)}</td>
-        <td><span class="sr">﷼</span> ${num(r.due)}</td>
-        <td>${r.status === 'Delivered' ? '<span class="badge delivered">Completed</span>' : (r.printCount ? '<span class="badge printed">Printed</span>' : '<span class="badge pending">Pending</span>')}</td>
-        <td><span class="badge">${r.printCount || 0}</span></td>
-        <td><span class="badge">${r.editCount || 0}</span></td>
-        <td>
-          <div class="actions">
-            <button class="btn" onclick="editMeasurement('${r.id}')" title="Edit"><i class="fas fa-edit"></i></button>
-            <button class="btn danger" onclick="deleteMeasurement('${r.id}')" title="Delete"><i class="fas fa-trash"></i></button>
-            <button class="btn success" onclick="prefillDelivery('${r.id}')" title="Deliver"><i class="fas fa-truck"></i></button>
-            <button class="btn primary" onclick="printMeasurementForm('${r.id}')" title="Print Form"><i class="fas fa-print"></i></button>
-            <button class="btn primary" onclick="printMeasurementInvoice('${r.id}')" title="Print Invoice"><i class="fas fa-file-invoice"></i></button>
-            <button class="whatsapp-btn" onclick="shareMeasurementWhatsApp('${r.id}')" title="Share via WhatsApp"><i class="fab fa-whatsapp"></i></button>
-          </div>
-        </td>
-      </tr>`).join('')}</tbody></table></div>`;
-    }
-
-    // ===== Print Individual Measurement Form =====
+    // 6. Visual Print Form (Requirement: EXACTLY with background image)
     window.printMeasurementForm = function (id) {
-      const measurements = store.get('measurements', []);
-      const measurement = measurements.find(m => m.id === id);
+      const m = store.get('measurements', []).find(x => x.id === id);
+      if (!m) return showToast('Record not found', 'error');
+      const formClone = document.querySelector('.professional-tailoring-form').cloneNode(true);
 
-      if (!measurement) {
-        showToast('Measurement not found', 'error');
-        return;
+      // Inject saved values into clones
+      formClone.querySelectorAll('input, select, textarea').forEach(i => {
+        const key = i.dataset.name;
+        const imgKey = i.dataset.img;
+
+        // Restore measurement points and named fields
+        if (key && m.measurements && m.measurements[key] !== undefined) i.setAttribute('value', m.measurements[key]);
+
+        // Restore MID values
+        if (imgKey && m.midValues && m.midValues[imgKey] !== undefined) i.setAttribute('value', m.midValues[imgKey]);
+
+        // Standard fields
+        if (i.id === 'serial-no') i.setAttribute('value', m.serial);
+        if (i.id === 'customer-name') i.setAttribute('value', m.name);
+        if (i.id === 'mobile-no') i.setAttribute('value', m.mobile);
+        if (i.id === 'tailoring-note') i.value = m.note || '';
+
+        const fields = ['booking-date', 'delivery-date', 'customer-design', 'total-pieces', 'customer-type', 'fabric', 'total-amount', 'advance', 'due-amount'];
+        if (fields.includes(i.id)) {
+          const objKey = i.id.replace('-amount', '').replace('-date', '').replace('customer-', '').replace('total-', 'total').replace('mobile-', 'mobile');
+          if (m[objKey] !== undefined) i.setAttribute('value', m[objKey]);
+        }
+      });
+
+      // Restore sidebar images on clone
+      if (m.sidebarImages) {
+        Object.entries(m.sidebarImages).forEach(([imgId, src]) => {
+          const img = formClone.querySelector(`#${imgId}`);
+          if (img) img.src = src;
+        });
       }
 
-      // Generate print-friendly form HTML
-      const formHTML = `
-        <div class="section">
-          <div class="section-header">
-            <h3>🧵 Measurement Form - ${measurement.serial}</h3>
-          </div>
-          <div class="section-body">
-            <div class="professional-tailoring-form" style="background: white; padding: 20px;">
-              <div class="tailoring-header">
-                <h2>AL-INJAZZ TAILORING</h2>
-                <p>Mobile: +966 53 028 2976</p>
-              </div>
-              
-              <div class="customer-info-section">
-                <div class="form-grid">
-                  <div class="field">
-                    <label>Customer Name</label>
-                    <div class="input-value"><strong>${measurement.name}</strong></div>
-                  </div>
-                  <div class="field">
-                    <label>Serial Number</label>
-                    <div class="input-value"><strong>${measurement.serial}</strong></div>
-                  </div>
-                  <div class="field">
-                    <label>Mobile Number</label>
-                    <div class="input-value">${measurement.mobile || 'N/A'}</div>
-                  </div>
-                  <div class="field">
-                    <label>Booking Date</label>
-                    <div class="input-value">${measurement.booking}</div>
-                  </div>
-                  <div class="field">
-                    <label>Delivery Date</label>
-                    <div class="input-value">${measurement.delivery}</div>
-                  </div>
-                  <div class="field">
-                    <label>Design</label>
-                    <div class="input-value">${measurement.design || 'N/A'}</div>
-                  </div>
-                  <div class="field">
-                    <label>Type</label>
-                    <div class="input-value">${measurement.type || 'N/A'}</div>
-                  </div>
-                  <div class="field">
-                    <label>Fabric</label>
-                    <div class="input-value">${measurement.fabric || 'N/A'}</div>
-                  </div>
-                  <div class="field">
-                    <label>Total Pieces</label>
-                    <div class="input-value">${measurement.totalPieces || 1}</div>
-                  </div>
-                  <div class="field">
-                    <label>Total Amount</label>
-                    <div class="input-value"><span class="sr">﷼</span> ${num(measurement.total)}</div>
-                  </div>
-                  <div class="field">
-                    <label>Advance</label>
-                    <div class="input-value"><span class="sr">﷼</span> ${num(measurement.advance)}</div>
-                  </div>
-                  <div class="field">
-                    <label>Due Amount</label>
-                    <div class="input-value"><span class="sr">﷼</span> ${num(measurement.due)}</div>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="measurement-section">
-                <h4>Measurements Details</h4>
-                <div class="form-grid">
-                  <div class="field">
-                    <label>Status</label>
-                    <div class="input-value">
-                      ${measurement.status === 'Delivered' ? '<span class="badge delivered">✓ Completed</span>' : '<span class="badge pending">⏳ Pending</span>'}
-                    </div>
-                  </div>
-                  <div class="field">
-                    <label>Created Date</label>
-                    <div class="input-value">${new Date(measurement.createdAt).toLocaleDateString()}</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+      // Restore Placed Images display and labels on clone
+      if (m.placedImages) {
+        Object.entries(m.placedImages).forEach(([pid, cfg]) => {
+          const el = formClone.querySelector(`#${pid}`);
+          if (el) {
+            el.style.display = cfg.visible ? 'block' : 'none';
+            const img = el.querySelector('img');
+            if (img) img.src = cfg.src;
+            const lbl = el.querySelector('.placed-label');
+            if (lbl) lbl.textContent = cfg.label;
+          }
+        });
+      }
+
+      // Restore backgrounds on clone
+      const fb = formClone.querySelector('#front-bg'); if (fb && m.frontBg) fb.style.backgroundImage = m.frontBg;
+      const bb = formClone.querySelector('#back-bg'); if (bb && m.backBg) bb.style.backgroundImage = m.backBg;
+
+      // Handle QR Code for Print
+      const qrContainer = formClone.querySelector('#orderQrCodeContainer');
+      if (qrContainer) {
+        const origQr = document.getElementById('orderQrCodeContainer');
+        if (origQr) {
+          const img = origQr.querySelector('img');
+          if (img) {
+            qrContainer.innerHTML = '';
+            const nImg = img.cloneNode(true);
+            nImg.style.width = '90px'; nImg.style.height = '90px';
+            qrContainer.appendChild(nImg);
+          }
+        }
+      }
+
+      const printStyles = `
+        <style>
+            @media print {
+                body { background: white !important; color: black !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+                .professional-tailoring-form { padding: 0 !important; box-shadow: none !important; border: none !important; width: 100% !important; max-width: 100% !important; }
+                .tailoring-main { display: flex !important; gap: 20px !important; }
+                .design-sidebar { width: 200px !important; display: block !important; }
+                .sketch-container { display: flex !important; gap: 20px !important; flex: 1 !important; }
+                .sketch-box { 
+                    border: 1px solid #eee !important; width: 380px !important; height: 500px !important;
+                    background-size: contain !important; background-repeat: no-repeat !important; background-position: center !important;
+                }
+                .m-point input { border: none !important; background: white !important; opacity: 0.9 !important; color: black !important; font-weight: bold !important; font-size: 16px !important; text-align: center !important; width: 60px !important; border-radius: 4px !important; }
+                input, select, textarea { border: none !important; background: transparent !important; pointer-events: none !important; appearance: none !important; }
+                button, .image-upload-box, .btn, .dropdown, .no-print { display: none !important; }
+                .tailoring-header { border-bottom: 2px solid #333 !important; padding-bottom: 20px !important; margin-bottom: 20px !important; }
+                .customer-info-grid-tailoring { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 15px !important; }
+                /* Ensure sidebar labels are visible */
+                .main-option { border: 1px solid #ddd !important; background: #fff !important; }
+                .placed-label { background: rgba(255,255,255,0.8) !important; color: black !important; padding: 2px !important; border-radius: 3px !important; }
+            }
+        </style>
       `;
 
-      printHTML(formHTML);
+      printHTML(`<div class="professional-tailoring-form">${formClone.innerHTML}</div>`, printStyles);
     };
+
+    window.deleteMeasurement = function (id) {
+      if (!confirm('Permanently delete this record?')) return;
+      const ms = store.get('measurements', []).filter(x => x.id !== id);
+      store.set('measurements', ms);
+      renderAllMeasurements(); renderStats(); renderHomeRecent();
+      showToast('Record deleted');
+    };
+
+    window.prefillDelivery = function (id) {
+      const m = store.get('measurements', []).find(x => x.id === id);
+      if (!m) return;
+      window.currentDeliveryMeasurementId = id;
+      setPage('home');
+      $('#td_name').value = m.name; $('#td_serial').value = m.serial; $('#td_mobile').value = m.mobile || '';
+      $('#td_pieces').value = m.totalPieces || 1; $('#td_amount').value = m.total || 0;
+      $('#td_method').value = 'Cash'; $('#td_date').value = todayStr();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    function measurementTable(rows) {
+      return `<div class="table-wrap"><table><thead><tr>
+            <th>Serial</th><th>Name</th><th>Mobile</th><th>Booking</th><th>Delivery</th>
+            <th>Total</th><th>Advance</th><th>Due</th><th>Actions</th>
+        </tr></thead><tbody>
+        ${rows.map(r => `<tr>
+            <td>${r.serial}</td><td><strong>${r.name}</strong></td><td>${r.mobile || ''}</td>
+            <td>${r.booking}</td><td><span style="color:red">${r.delivery}</span></td>
+            <td>﷼ ${num(r.total)}</td><td>﷼ ${num(r.advance)}</td><td style="font-weight:bold; color:var(--primary)">﷼ ${num(r.due)}</td>
+            <td>
+              <div class="actions">
+                <button class="btn" onclick="editMeasurement('${r.id}')" title="Edit"><i class="fas fa-edit"></i></button>
+                <button class="btn success" onclick="prefillDelivery('${r.id}')" title="Deliver"><i class="fas fa-truck"></i></button>
+                <button class="btn primary" onclick="printMeasurementForm('${r.id}')" title="Print Form"><i class="fas fa-print"></i></button>
+                <button class="btn primary" onclick="printMeasurementInvoice('${r.id}')" title="Print Invoice"><i class="fas fa-file-invoice"></i></button>
+                <button class="btn danger" onclick="deleteMeasurement('${r.id}')" title="Delete"><i class="fas fa-trash"></i></button>
+              </div>
+            </td>
+        </tr>`).join('')}</tbody></table></div>`;
+    }
+
+
 
     // ===== Home Page Functions =====
     function renderStats() {
@@ -6066,6 +6060,7 @@
       $('#allMeasurementsTable').innerHTML = filtered.length ? measurementTable(filtered) : `<div class="metric"><h4>No measurements</h4></div>`;
     }
 
+    // Unified search for All Measurements
     $('#allSearch').addEventListener('input', renderAllMeasurements);
 
     $('#printAllMeasurements').addEventListener('click', () => {
@@ -6073,87 +6068,11 @@
       printHTML(`<div class="section"><div class="section-header"><h3>📋 All measurements</h3></div><div class="section-body">${html}</div></div>`);
     });
 
-    // ===== Measurement Table Action Functions =====
-    window.printMeasurementInvoice = function (id) {
-      const measurements = store.get('measurements', []);
-      const measurement = measurements.find(m => m.id === id);
-
-      if (!measurement) {
-        showToast('Measurement not found', 'error');
-        return;
-      }
-
-      const invoiceHTML = generateInvoice(measurement);
-      printHTML(invoiceHTML);
-    };
-
     window.shareMeasurementWhatsApp = function (id) {
       const measurements = store.get('measurements', []);
       const measurement = measurements.find(m => m.id === id);
-
-      if (!measurement) {
-        showToast('Measurement not found', 'error');
-        return;
-      }
-
+      if (!measurement) return showToast('Measurement not found', 'error');
       shareViaWhatsApp(measurement);
-    };
-
-    // ===== Delete Measurement =====
-    window.deleteMeasurement = function (id) {
-      if (!confirm('Are you sure you want to delete this measurement?')) return;
-      const list = store.get('measurements', []);
-      const idx = list.findIndex(x => x.id === id);
-      if (idx > -1) {
-        list.splice(idx, 1);
-        store.set('measurements', list);
-        renderAllMeasurements();
-        renderStats();
-        renderHomeRecent();
-        showToast('Measurement deleted');
-      }
-    };
-
-    // ===== Edit Measurement =====
-    window.editMeasurement = function (id) {
-      const ms = store.get('measurements', []);
-      const m = ms.find(x => x.id === id);
-      if (!m) {
-        showToast('Measurement not found', 'error');
-        return;
-      }
-
-      // Switch to tailoring form and populate data
-      setPage('newMeasurement');
-
-      // Populate form fields
-      setTimeout(() => {
-        document.getElementById('serial-no').value = m.serial;
-        document.getElementById('booking-date').value = m.booking;
-        document.getElementById('delivery-date').value = m.delivery;
-        document.getElementById('customer-name').value = m.name;
-        document.getElementById('mobile-no').value = m.mobile;
-        document.getElementById('customer-design').value = m.design;
-        document.getElementById('total-pieces').value = m.totalPieces;
-        document.getElementById('customer-type').value = m.type;
-        document.getElementById('fabric').value = m.fabric;
-        document.getElementById('total-amount').value = m.total;
-        document.getElementById('advance').value = m.advance;
-        document.getElementById('due-amount').value = m.due;
-
-        // Update copy section
-        const event = new Event('input');
-        document.getElementById('customer-name').dispatchEvent(event);
-        document.getElementById('mobile-no').dispatchEvent(event);
-        document.getElementById('customer-design').dispatchEvent(event);
-        document.getElementById('customer-type').dispatchEvent(event);
-        document.getElementById('fabric').dispatchEvent(event);
-        document.getElementById('total-amount').dispatchEvent(event);
-        document.getElementById('advance').dispatchEvent(event);
-        document.getElementById('total-pieces').dispatchEvent(event);
-
-        showToast('Measurement loaded for editing');
-      }, 100);
     };
 
     // ===== Receivable Functions =====
@@ -7242,7 +7161,7 @@
       // Apply to Sketch inputs (optional tooltips)
       $$('.sketch-box input').forEach(inp => {
         const key = inp.dataset.name;
-        if (input && currentLabels[key]) inp.title = currentLabels[key];
+        if (inp && currentLabels[key]) inp.title = currentLabels[key];
       });
     }
 
@@ -7432,150 +7351,102 @@
     });
 
     // ===== Print Function =====
-    function printHTML(html) {
-      // Create a clone of current form to capture all input values
-      const tempDiv = document.createElement('div');
-      tempDiv.innerHTML = html;
+    // Unified Shadow Print Handler (No window.open to prevent blank pages)
+    function printHTML(html, extraStyles = '') {
+      const area = $('#printArea');
+      area.innerHTML = '';
 
-      // Find all input elements in print content and replace them with their values
-      const inputs = tempDiv.querySelectorAll('input, select, textarea');
-      inputs.forEach(input => {
-        if (input.type === 'checkbox' || input.type === 'radio') {
-          // For checkboxes/radios, show checked state
-          if (input.checked) {
-            const span = document.createElement('span');
-            span.textContent = '✓';
-            span.style.fontWeight = 'bold';
-            span.style.color = 'black';
-            input.parentNode.replaceChild(span, input);
-          } else {
-            const span = document.createElement('span');
-            span.textContent = '☐';
-            span.style.color = 'black';
-            input.parentNode.replaceChild(span, input);
-          }
-        } else if (input.type === 'file') {
-          // Hide file inputs
-          input.style.display = 'none';
-        } else {
-          // For text inputs, show value as plain text
-          const value = input.value || '';
-          const span = document.createElement('span');
-          span.textContent = value;
-          span.style.fontWeight = 'bold';
-          span.style.color = 'black';
-          span.style.border = '1px solid #333';
-          span.style.padding = '4px 6px';
-          span.style.background = 'white';
-          span.style.display = 'inline-block';
-          span.style.minWidth = '80px';
+      const content = document.createElement('div');
+      content.innerHTML = html;
 
-          // Copy any important styling
-          if (input.style.width) span.style.width = input.style.width;
-          if (input.style.textAlign) span.style.textAlign = input.style.textAlign;
+      // Inject Styles to avoid blank pages with no formatting
+      const siteStyles = Array.from(document.querySelectorAll('link[rel="stylesheet"], style')).map(s => s.outerHTML).join('');
+      content.insertAdjacentHTML('afterbegin', siteStyles + `<style>@media print { ${extraStyles} }</style>`);
 
-          input.parentNode.replaceChild(span, input);
-        }
+      // Ensure all input values are readable in print
+      content.querySelectorAll('input, select, textarea').forEach(inp => {
+        const val = inp.value || inp.getAttribute('value') || '';
+        const span = document.createElement('span');
+        span.textContent = val;
+        span.style.cssText = "font-weight:bold; border-bottom:1px solid #000; padding:2px 4px; color:#000;";
+        inp.parentNode.replaceChild(span, inp);
       });
 
-      // Update print area with processed content
-      const area = $('#printArea');
-      area.innerHTML = tempDiv.innerHTML;
+      area.appendChild(content);
       area.style.display = 'block';
       area.style.position = 'absolute';
-      area.style.left = '0';
-      area.style.top = '0';
-      area.style.width = '100%';
-      area.style.background = 'white';
-      area.style.zIndex = '9999';
+      area.style.left = '0'; area.style.top = '0'; area.style.width = '100%';
+      area.style.background = 'white'; area.style.zIndex = '99999';
 
-      // Trigger print dialog
-      window.print();
-
-      // Hide print area after printing
-      area.style.display = 'none';
-      area.innerHTML = '';
+      setTimeout(() => {
+        window.print();
+        area.style.display = 'none';
+        area.innerHTML = '';
+      }, 600);
     }
 
     // ===== Tailoring Form Print Function =====
     function tailoringPrintForm(andSave = false) {
-      // Get the professional tailoring form
-      const formElement = document.querySelector('.professional-tailoring-form');
-      if (!formElement) {
-        showToast('Form not found', 'error');
-        return;
-      }
+      const name = document.getElementById('customer-name').value;
+      const mobile = document.getElementById('mobile-no').value;
+      if (!name || !mobile) return showToast('Name and Mobile required', 'error');
 
+      // 1. Ensure QR Code is updated
+      const sn = document.getElementById('serial-no').value;
+      generateOrderQR(sn);
+
+      // 2. Handle Save if requested (Without resetting yet)
       if (andSave) {
-        tailoringSaveToERP();
+        tailoringSaveToERP(false);
       }
 
-      // Ensure QR is generated before printing
-      const currentSerial = document.getElementById('serial-no').value;
-      generateOrderQR(currentSerial);
+      // 3. Prepare the Form for Printing (Using the LIVE form state)
+      const formElement = document.querySelector('.professional-tailoring-form');
+      if (!formElement) return;
 
-      // Clone the form to capture all input values
-      const formClone = formElement.cloneNode(true);
+      const clone = formElement.cloneNode(true);
 
-      // Copy all input values to the clone
-      const originalInputs = formElement.querySelectorAll('input, select, textarea');
-      const clonedInputs = formClone.querySelectorAll('input, select, textarea');
-
-      originalInputs.forEach((original, index) => {
-        const cloned = clonedInputs[index];
-        if (cloned) {
-          if (original.tagName === 'SELECT') {
-            // For select, we want to show the selected option text, not just the value
-            const selectedOption = original.options[original.selectedIndex];
-            const text = selectedOption ? selectedOption.text : original.value;
-
-            // Create a span to replace the select for better printing
-            const span = document.createElement('span');
-            span.textContent = text;
-            span.className = cloned.className;
-            span.style.cssText = window.getComputedStyle(original).cssText;
-            span.style.border = 'none';
-            span.style.borderBottom = '1px solid #333';
-            span.style.appearance = 'none';
-            span.style.padding = '0';
-            span.style.background = 'transparent';
-            cloned.parentNode.replaceChild(span, cloned);
-          } else {
-            cloned.value = original.value;
-            cloned.setAttribute('value', original.value); // Explicitly set attribute for print
-          }
-
-          // For checkboxes and radio buttons, copy checked state
-          if (original.type === 'checkbox' || original.type === 'radio') {
-            cloned.checked = original.checked;
-            if (original.checked) cloned.setAttribute('checked', 'checked');
+      // Mirror input values to attributes for cloning
+      formElement.querySelectorAll('input, select, textarea').forEach((inp, idx) => {
+        const cInp = clone.querySelectorAll('input, select, textarea')[idx];
+        if (cInp) {
+          cInp.setAttribute('value', inp.value);
+          if (inp.tagName === 'SELECT') {
+            cInp.setAttribute('data-selected-text', inp.options[inp.selectedIndex]?.text || '');
           }
         }
       });
 
-      // Remove Action Buttons from clone
-      const actionButtons = formClone.querySelector('.print-btn');
-      if (actionButtons) actionButtons.remove();
+      // Ensure QR Image is ready in clone
+      const origQrImg = document.getElementById('orderQrCodeContainer').querySelector('img');
+      if (origQrImg) {
+        const cQr = clone.querySelector('#orderQrCodeContainer');
+        if (cQr) {
+          cQr.innerHTML = '';
+          const nImg = origQrImg.cloneNode(true);
+          nImg.style.width = '90px'; nImg.style.height = '90px';
+          cQr.appendChild(nImg);
+        }
+      }
 
-      // Remove Note Section from clone if empty? No, keep it.
+      const styles = `
+                body { background: white !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+                .professional-tailoring-form { max-width: 100% !important; border: none !important; box-shadow: none !important; margin: 0 !important; padding: 10px !important; }
+                .design-sidebar { display: block !important; width: 180px !important; }
+                .sketch-container { display: flex !important; gap: 15px !important; }
+                .sketch-box { width: 350px !important; height: 480px !important; border: 1px solid #ddd !important; }
+                .no-print, .print-btn, .btn, .dropdown, button { display: none !important; }
+                input, select, textarea { border: none !important; background: transparent !important; color: black !important; font-weight: bold !important; font-size: 14px !important; }
+                .placed-label { background: rgba(255,255,255,0.8) !important; color: #000 !important; }
+            `;
 
-      // Handle Display Inputs (Floating inputs) - ensure they are positioned correctly
-      // The styles should handle this, but we need to make sure the clone is 100% width
-      formClone.style.maxWidth = '100%';
-      formClone.style.margin = '0';
-      formClone.style.border = 'none';
-      formClone.style.boxShadow = 'none';
+      // Trigger the specialized print handler
+      printHTML(`<div class="professional-tailoring-form">${clone.innerHTML}</div>`, styles);
 
-      const printArea = document.getElementById('printArea');
-      printArea.innerHTML = '';
-      printArea.appendChild(formClone);
-
-      // Add a small delay to ensure rendering before print
-      setTimeout(() => {
-        window.print();
-        // Clear after print
-        // printArea.innerHTML = ''; 
-      }, 500);
+      // 4. Finally reset if it was a "Save & Print" action
+      if (andSave) {
+        setTimeout(resetMeasurementForm, 2000);
+      }
     }
 
     // ===== LIVE TRACKING SYSTEM =====
@@ -8337,76 +8208,88 @@
     }
 
     // Handle sidebar image uploads
-    document.getElementById('sidebarImageUpload').addEventListener('change', function (e) {
-      const files = e.target.files;
-      if (files.length > 0) {
-        const sidebarImages = store.get('sidebarImages', []);
+    const sidebarUpload = document.getElementById('sidebarImageUpload');
+    if (sidebarUpload) {
+      sidebarUpload.addEventListener('change', function (e) {
+        const files = e.target.files;
+        if (files.length > 0) {
+          const sidebarImages = store.get('sidebarImages', []);
 
-        Array.from(files).forEach(file => {
-          const reader = new FileReader();
-          reader.onload = function (event) {
-            sidebarImages.push({
-              id: uuid(),
-              name: file.name,
-              url: event.target.result,
-              type: 'sidebar'
-            });
-            store.set('sidebarImages', sidebarImages);
-          };
-          reader.readAsDataURL(file);
-        });
-
-        document.getElementById('sidebarImageCount').textContent = `${files.length} file(s) selected`;
-        showToast(`${files.length} sidebar image(s) uploaded`);
-      }
-    });
-
-    // Handle background image uploads
-    document.getElementById('backgroundImageUpload').addEventListener('change', function (e) {
-      const files = e.target.files;
-      if (files.length > 0) {
-        const backgroundImages = store.get('backgroundImages', []);
-
-        Array.from(files).forEach(file => {
-          const reader = new FileReader();
-          reader.onload = function (event) {
-            backgroundImages.push({
-              id: uuid(),
-              name: file.name,
-              url: event.target.result,
-              type: 'background'
-            });
-            store.set('backgroundImages', backgroundImages);
-          };
-          reader.readAsDataURL(file);
-        });
-
-        document.getElementById('backgroundImageCount').textContent = `${files.length} file(s) selected`;
-        showToast(`${files.length} background image(s) uploaded`);
-      }
-    });
-
-    // Handle form heading image upload
-    document.getElementById('formHeadingImageUpload').addEventListener('change', function (e) {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = function (event) {
-          const imageData = event.target.result;
-          store.set('formHeadingImage', imageData);
-
-          // Update the logo in the form header
-          const logoElements = document.querySelectorAll('.header-logo');
-          logoElements.forEach(el => {
-            el.src = imageData;
+          Array.from(files).forEach(file => {
+            const reader = new FileReader();
+            reader.onload = function (event) {
+              sidebarImages.push({
+                id: uuid(),
+                name: file.name,
+                url: event.target.result,
+                type: 'sidebar'
+              });
+              store.set('sidebarImages', sidebarImages);
+            };
+            reader.readAsDataURL(file);
           });
 
-          document.getElementById('formHeadingImageName').textContent = file.name;
-          showToast('Form heading image updated');
-        };
-        reader.readAsDataURL(file);
-      }
-    });
+          const countEl = document.getElementById('sidebarImageCount');
+          if (countEl) countEl.textContent = `${files.length} file(s) selected`;
+          showToast(`${files.length} sidebar image(s) uploaded`);
+        }
+      });
+    }
+
+    // Handle background image uploads
+    const bgUpload = document.getElementById('backgroundImageUpload');
+    if (bgUpload) {
+      bgUpload.addEventListener('change', function (e) {
+        const files = e.target.files;
+        if (files.length > 0) {
+          const backgroundImages = store.get('backgroundImages', []);
+
+          Array.from(files).forEach(file => {
+            const reader = new FileReader();
+            reader.onload = function (event) {
+              backgroundImages.push({
+                id: uuid(),
+                name: file.name,
+                url: event.target.result,
+                type: 'background'
+              });
+              store.set('backgroundImages', backgroundImages);
+            };
+            reader.readAsDataURL(file);
+          });
+
+          const count = document.getElementById('backgroundImageCount');
+          if (count) count.textContent = `${files.length} file(s) selected`;
+          showToast(`${files.length} background image(s) uploaded`);
+        }
+      });
+    }
+
+    // Handle form heading image upload
+    const headingUpload = document.getElementById('formHeadingImageUpload');
+    if (headingUpload) {
+      headingUpload.addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (file) {
+          const reader = new FileReader();
+          reader.onload = function (event) {
+            const imageData = event.target.result;
+            store.set('formHeadingImage', imageData);
+
+            // Update the logo in the form header
+            const logoElements = document.querySelectorAll('.header-logo');
+            logoElements.forEach(el => {
+              el.src = imageData;
+            });
+
+            const nameEl = document.getElementById('formHeadingImageName');
+            if (nameEl) nameEl.textContent = file.name;
+            showToast('Form heading image updated');
+          };
+          reader.readAsDataURL(file);
+        }
+      });
+    }
 
     // Load saved design settings
     function loadDesignSettings() {
@@ -8715,9 +8598,14 @@ ${Object.entries(measurementData.measurements || {}).map(([key, value]) =>
     }
 
     // ===== Invoice Generation =====
-    function generateInvoice(measurementData) {
+    // ===== ANTIGRAVITY FIX: Invoice with Tracking QR =====
+    window.generateInvoice = function (measurementData) {
       const barcode = generateBarcode(measurementData.serial);
-      const qrCode = generateQRCode(measurementData.serial);
+
+      // Generate Tracking URL (Hypothetical or Local)
+      const baseUrl = window.location.href.split('#')[0];
+      const trackingLink = `${baseUrl}#tracking?serial=${measurementData.serial}`;
+      const qrCode = `https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=${encodeURIComponent(trackingLink)}`;
 
       return `
         <div class="invoice-container">
@@ -8727,7 +8615,8 @@ ${Object.entries(measurementData.measurements || {}).map(([key, value]) =>
             </div>
             <h2>AL-INJAZZ TAILORING</h2>
             <div class="qr-container">
-              <img src="${qrCode}" alt="QR Code">
+              <img src="${qrCode}" alt="Scan to Track">
+              <div style="font-size:10px;margin-top:2px;">Scan to Track</div>
             </div>
           </div>
           
@@ -8775,9 +8664,14 @@ ${Object.entries(measurementData.measurements || {}).map(([key, value]) =>
           <div class="invoice-total">
             Total Due: ${measurementData.due || 0} SR
           </div>
+          
+          <div style="text-align:center; margin-top:30px; font-size:12px; color:#666;">
+            <p>Thank you for your business!</p>
+            <p>Track your order at: ${trackingLink}</p>
+          </div>
         </div>
       `;
-    }
+    };
 
     // ===== MODULE 1: SITE SETTINGS - GLOBAL CONFIGURATION =====
     function saveGlobalSettings() {
@@ -9053,88 +8947,139 @@ ${Object.entries(measurementData.measurements || {}).map(([key, value]) =>
       }
     });
 
-    // ===== MODULE 4: GLOBAL ELEMENTS & QR CODE MANAGEMENT =====
-    function generateDynamicQRCode(formId) {
-      // Generate unique QR code for each form
-      const qrData = `form_${formId}_${Date.now()}`;
-      const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=${encodeURIComponent(qrData)}`;
+    // ========== CONSOLIDATED INVOICE & PRINT SYSTEM (ANTIGRAVITY v2) ==========
 
-      // Update QR code in header
-      const headerQR = document.querySelector('.header-qr');
-      if (headerQR) {
-        headerQR.src = qrCodeUrl;
+    // helper: Generate Barcode
+    function generateBarcode(text) {
+      try {
+        const canvas = document.createElement('canvas');
+        JsBarcode(canvas, text, { format: "CODE128", width: 2, height: 40, displayValue: false });
+        return canvas.toDataURL("image/png");
+      } catch (e) {
+        console.error("Barcode failed", e);
+        return "";
       }
-
-      // Save QR code for this form
-      const formQRCodes = store.get('formQRCodes', {});
-      formQRCodes[formId] = qrCodeUrl;
-      store.set('formQRCodes', formQRCodes);
-
-      return qrCodeUrl;
     }
 
-    // Enhanced form save function to include QR code generation
-    const originalTailoringSaveToERP = window.tailoringSaveToERP;
-    window.tailoringSaveToERP = function () {
-      // Generate unique form ID
-      const formId = 'form_' + Date.now();
+    // helper: Generate QR (using qrcode.js)
+    function generateQRDataURL(text) {
+      return `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(text)}`;
+    }
 
-      // Generate QR code for this form
-      generateDynamicQRCode(formId);
+    window.generateInvoice = function (m) {
+      const barcode = generateBarcode(m.serial);
+      // Requirement 3B: Customer scan link for tracking
+      const trackUrl = window.location.href.split('#')[0] + "#tracking?serial=" + m.serial;
+      const qr = generateQRDataURL(trackUrl);
 
-      // Call original function
-      if (originalTailoringSaveToERP) {
-        originalTailoringSaveToERP();
-      }
+      return `
+            <div class="invoice-container" style="font-family: Inter, sans-serif; color: #333; padding: 30px; border: 1px solid #eee;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #333; padding-bottom: 15px;">
+                    <div>
+                        <h1 style="margin: 0; color: #2563eb;">AL-INJAZZ TAILORING</h1>
+                        <p style="margin: 5px 0;">Premium Bespoke Tailoring</p>
+                        <p style="margin: 2px 0; font-size: 14px;">Contact: +966 53 028 2976</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <img src="${barcode}" style="height: 40px; margin-bottom: 5px;"><br>
+                        <strong style="font-size: 18px;">SERIAL: ${m.serial}</strong>
+                    </div>
+                </div>
 
-      showToast('Form saved with dynamic QR code');
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 25px;">
+                    <div>
+                        <h3 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Customer Info</h3>
+                        <p><strong>Name:</strong> ${m.name}</p>
+                        <p><strong>Mobile:</strong> ${m.mobile}</p>
+                        <p><strong>Booking:</strong> ${m.booking}</p>
+                        <p style="color: #ef4444;"><strong>Delivery:</strong> ${m.delivery}</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <h3 style="border-bottom: 1px solid #ddd; padding-bottom: 5px; text-align: right;">Scan to Track Order</h3>
+                        <img src="${qr}" style="width: 100px; height: 100px; margin-top: 10px; border: 1px solid #eee; padding: 5px;">
+                        <p style="font-size: 10px; color: #666; margin-top: 5px;">Status: ${m.status || 'Pending'}</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h3 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Order Summary</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+                        <tr style="background: #f8fafc;">
+                            <th style="text-align: left; padding: 10px; border-bottom: 1px solid #ddd;">Description</th>
+                            <th style="text-align: right; padding: 10px; border-bottom: 1px solid #ddd;">Details</th>
+                        </tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #f1f5f9;">Design Style</td><td style="text-align: right; padding: 10px; border-bottom: 1px solid #f1f5f9;">${m.design.toUpperCase()}</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #f1f5f9;">Fabric Selection</td><td style="text-align: right; padding: 10px; border-bottom: 1px solid #f1f5f9;">${m.fabric || 'Standard'}</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #f1f5f9;">Total Pieces</td><td style="text-align: right; padding: 10px; border-bottom: 1px solid #f1f5f9;">${m.totalPieces}</td></tr>
+                    </table>
+                </div>
+
+                <div style="margin-top: 30px; padding: 20px; background: #f8fafc; border-radius: 8px;">
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;"><span>Total Amount</span><strong>${m.total} SR</strong></div>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;"><span>Advance Paid</span><strong>${m.advance} SR</strong></div>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0; border-top: 1px solid #ddd; padding-top: 10px; color: #ef4444; font-size: 1.2em;">
+                        <span>BALANCE DUE</span><strong>${m.due} SR</strong>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px; text-align: center; color: #64748b; font-size: 12px; border-top: 1px dashed #ddd; padding-top: 20px;">
+                    <p>Thank you for choosing AL-INJAZZ. Please bring this invoice for delivery.</p>
+                    <p>Track your status at: ${trackUrl}</p>
+                </div>
+            </div>
+        `;
     };
 
-    // Initialize drag and drop for measurement inputs
-    document.addEventListener('DOMContentLoaded', function () {
-      loadInputConfiguration();
-      loadSavedImages();
-      initializeImageUploadSystem();
-      loadInputRenames();
+    window.printMeasurementInvoice = function (id) {
+      const m = store.get('measurements', []).find(x => x.id === id);
+      if (!m) return showToast('Not found', 'error');
 
-      // Load global settings
-      const globalSettings = store.get('globalSettings', {});
-      if (globalSettings.shopName) {
-        document.getElementById('globalShopName').value = globalSettings.shopName;
-      }
-      if (globalSettings.contactNumber) {
-        document.getElementById('globalContactNumber').value = globalSettings.contactNumber;
-      }
-      if (globalSettings.shopAddress) {
-        document.getElementById('globalShopAddress').value = globalSettings.shopAddress;
-      }
+      // Update print count
+      const ms = store.get('measurements', []);
+      const idx = ms.findIndex(x => x.id === id);
+      ms[idx].printCount = (ms[idx].printCount || 0) + 1;
+      store.set('measurements', ms);
 
-      // Load global logo
-      const globalLogo = store.get('globalLogo', '');
-      if (globalLogo) {
-        const preview = document.getElementById('globalLogoPreview');
-        if (preview) {
-          preview.src = globalLogo;
-          preview.style.display = 'block';
+      printHTML(generateInvoice(m));
+    };
+
+    // Unified Enter Key Navigation
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        const target = e.target;
+        if (target.tagName === 'INPUT' || target.tagName === 'SELECT' || target.tagName === 'TEXTAREA') {
+          // If it's the save button or something with 'no-enter-nav', skip
+          if (target.classList.contains('no-enter')) return;
+
+          e.preventDefault();
+          const inputs = Array.from(document.querySelectorAll('.page.active input:not([readonly]):not([disabled]), .page.active select:not([disabled]), .page.active textarea:not([disabled])'))
+            .filter(el => el.offsetParent !== null);
+
+          const idx = inputs.indexOf(target);
+          if (idx > -1 && idx < inputs.length - 1) {
+            inputs[idx + 1].focus();
+            if (inputs[idx + 1].select) inputs[idx + 1].select();
+          } else {
+            // Last field - maybe blur or trigger primary action?
+            target.blur();
+          }
         }
-        updateGlobalLogo(globalLogo);
       }
-
-      // Apply input renames if they exist
-      applyInputRenames();
-
-      // Make existing inputs draggable
-      document.querySelectorAll('.top-input-group').forEach(makeDraggable);
     });
 
-    // Start the application
-    initDemo();
-    const _storedLogo = store.get('shopLogo', '');
-    if (_storedLogo) {
-      const _el = document.getElementById('shopLogo');
-      if (_el) _el.innerHTML = `<img src="${_storedLogo}" style="width: 100%; height: 100%; object-fit: cover; border-radius: 14px;">`;
-    }
-    setPage('home');
+    // Final Init Overrides
+    document.addEventListener('DOMContentLoaded', () => {
+      // Ensure buttons have correct listeners
+      const saveBtn = document.querySelector('#newMeasurement .btn.success');
+      if (saveBtn) saveBtn.setAttribute('onclick', 'tailoringSaveToERP()');
+
+      // Setup calculation listeners on DOM ready for fresh pages
+      const total = document.getElementById('total-amount');
+      if (total) total.addEventListener('input', calculateLogic);
+      const adv = document.getElementById('advance');
+      if (adv) adv.addEventListener('input', calculateLogic);
+    });
+
   </script>
 </body>
 
